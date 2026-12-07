@@ -10,7 +10,7 @@ import sys
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent
-SEED_INDICES = {"consistency": (4,), "probability": range(5), "mc_dropout": (4,)}
+SEED_INDICES = {"consistency": (4,), "probability": range(5), "mc_dropout": (4,), "supervised": range(5)}
 ACTIVITY_MAPPING = {
     "sitting": "sitting", "Sitting and relaxing": "sitting", "sit": "sitting",
     "standing": "standing", "Standing still": "standing", "std": "standing",
@@ -36,8 +36,15 @@ def main() -> None:
     if args.source.casefold() == args.target.casefold():
         parser.error("source and target must be different datasets")
 
-    config_name = f"{args.method}_{args.backbone}"
-    config_path = Path("iterative_self_training_config") / f"{config_name}.json"
+    supervised = args.method == "supervised"
+    if supervised and args.backbone != "backbone1":
+        parser.error("the bundled historical supervised recipe uses backbone1")
+    if supervised:
+        config_name = "supervised"
+        config_path = Path("sample_configs/supervised.json")
+    else:
+        config_name = f"{args.method}_{args.backbone}"
+        config_path = Path("iterative_self_training_config") / f"{config_name}.json"
     try:
         config = json.loads((ROOT / config_path).read_text(encoding="utf-8"))
     except (OSError, ValueError) as error:
@@ -52,8 +59,7 @@ def main() -> None:
     settings = {
         "window_size": 150,
         "max_unlabelled_windows": 40_000_000,
-        "leave_one_subject_out_cross_validation": False,
-        "test_subject_number": 0,
+        "leave_one_subject_out_cross_validation": supervised,
         "eval_on_unlabeled_dataset": True,
     }
     if args.dry_run:
@@ -97,12 +103,20 @@ def main() -> None:
         self_har_models, "create_1d_conv_core_model", builder
     ):
         for seed in seeds:
-            run_self_har.main(
-                config=config_name, labelled_dataset_path=args.source,
-                unlabelled_dataset_path=args.target, working_directory="run",
-                activity_mapping=ACTIVITY_MAPPING.copy(), seed=seed,
-                **settings, **mc_settings,
-            )
+            run_args = {
+                "config": config_name,
+                "labelled_dataset_path": args.source,
+                "unlabelled_dataset_path": args.target,
+                "working_directory": "run",
+                "activity_mapping": ACTIVITY_MAPPING.copy(),
+                "seed": seed,
+                **settings,
+                **mc_settings,
+            }
+            subjects = run_self_har.main(test_subject_number=0, **run_args)
+            if supervised:
+                for fold in range(1, len(subjects)):
+                    run_self_har.main(test_subject_number=fold, **run_args)
 
 
 if __name__ == "__main__":

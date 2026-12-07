@@ -190,7 +190,8 @@ def main(config="self_har", labelled_dataset_path="Pamap2_processed", unlabelled
     if diagnostics_context is not None:
         diagnostics_context["working_directory"] = working_directory
 
-    resume_state_path = os.path.join(working_directory, f"resume_state_seed{seed}.json")
+    fold_suffix = f"_fold{test_subject_number}" if leave_one_subject_out_cross_validation else ""
+    resume_state_path = os.path.join(working_directory, f"resume_state_seed{seed}{fold_suffix}.json")
     resume_state = _load_resume_state(resume_state_path)
     completed_resume_rounds = set()
     if resume_state is not None:
