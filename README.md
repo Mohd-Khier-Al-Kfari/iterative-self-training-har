@@ -35,6 +35,23 @@ MC Dropout uses inference dropout 0.1. The configs retain the legacy selector `t
 
 The launcher and configuration dispatch were checked locally. Full training results and parity with archived paper runs have yet to be verified in this checkout.
 
+## Original launch scripts and supervised baseline
+
+The original launch scripts use preset dataset pairs and seeds. Run them from the repository root. The six-config launcher above is the entry point for explicit backbone selection and the paper's MC Dropout settings.
+
+| Original command | Configuration |
+|---|---|
+| `python try_prob.py` | `sample_configs/self_har_ssm_loop_probability.json` |
+| `python try_cons.py` | `sample_configs/self_har_ssm_loop_consistency.json` |
+| `python try_cons_testing.py` | `sample_configs/self_har_ssm_loop_testing_consistency.json` |
+| `python try_supervised.py` | `sample_configs/supervised.json` |
+
+The original supervised script runs leave-one-subject-out evaluation. Once its result summaries are available under `run/supervised/`, aggregate them with:
+
+```bash
+python analysis/supervised/report_supervised_loso_stats.py --root run/supervised --output-dir run/supervised_report
+```
+
 ## License
 
 See [LICENSE](LICENSE) for GPL-3.0 terms.
