@@ -1,3 +1,7 @@
+# Paper: Al Kfari, M. K., Moya Rueda, F., and Lüdtke, S. (2027). Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition. ACM SAC 2027.
+# DOI: https://doi.org/10.1145/3863959.3873432
+# Attribution and license notices: NOTICE.md
+
 import os
 import numpy as np
 import self_har_utilities
@@ -12,25 +16,7 @@ __author__ = "Moh'd Khier Al Kfari"
 __copyright__ = "Copyright (C) 2024 Moh'd Khier Al Kfari"
 
 """
-Complementing the work of Al Kfari, Moh'D. Khier, and Lüdtke, Stefan: Domain Adaptation in Human Activity Recognition through Self-Training
-
-@article{10.1145/3675094.3678465,
-  author = {Al Kfari, Moh'D. Khier and Lüdtke, Stefan},
-  title = {Domain Adaptation in Human Activity Recognition through Self-Training},
-  year = {2024},
-  issue_date = {2024},
-  publisher = {Association for Computing Machinery},
-  address = {New York, NY, USA},
-  journal = {Companion of the 2024 on ACM International Joint Conference on Pervasive and Ubiquitous Computing},
-  doi = {10.1145/3675094.3678465},
-  abstract = {We investigate domain adaptation for Human Activity Recognition (HAR), where a model trained on one dataset (source) is applied to another dataset (target) with different characteristics. Specifically, we focus on evaluating the performance of SelfHAR, a recently introduced semi-supervised learning framework rooted in self-training. Unlike typical semi-supervised approaches that leverage unlabeled data to enhance model performance on a labeled dataset, our investigation centers on evaluating the performance gain on the unlabeled target data.
-
-Our findings indicate that the SelfHAR algorithm can achieve performance levels nearly equivalent to supervised learning, achieving an F1 score of approximately 0.8 across datasets from different environments, even without labels for the target dataset. Furthermore, our approach consistently enhances performance compared to models trained solely on the source dataset, demonstrating its efficacy in adapting HAR models to diverse environmental conditions.},
-  keywords = {domain adaptation, human activity recognition, self-training, semi-supervised learning, transfer learning}
-}
-
-Access to Article:
-    https://doi.org/10.1145/3675094.3678465
+Prior work: Al Kfari and Lüdtke (2024), Domain Adaptation in Human Activity Recognition through Self-Training. https://doi.org/10.1145/3675094.3678465
 
 Contact: mohd.kfari@uni-rostock.de
 

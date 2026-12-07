@@ -95,12 +95,6 @@ Target weighted F1 (%) from Table 2, mean ± standard deviation over five seeds.
 
 *Paper Figure 3. Accuracy is measured on the newly admitted pseudo-labels at each target admission fraction.*
 
-## Supporting research code
+## Citation and license
 
-The accompanying root-level scripts retain the original consistency and prediction helpers, result aggregation, model prototypes, tuning utilities, and older batch automation. The standard release uses `run_experiment.py` for the six paper configurations.
-
-The experimental MLP and tuning scripts may need additional dependencies, such as TorchVision, TensorFlow, Optuna, or Weights & Biases, depending on the script. Some retain machine-specific defaults. The old `launch_max_gpu.py` is included as a reference to the original batch workflow. Its job list refers to the retired `try*.py` launchers.
-
-## License
-
-See [LICENSE](LICENSE) for GPL-3.0 terms.
+Please cite the [SAC 2027 paper](https://doi.org/10.1145/3863959.3873432). Citation metadata is available in [CITATION.cff](CITATION.cff). See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for the existing license terms, upstream credits, and figure attribution.

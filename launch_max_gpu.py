@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Paper: Al Kfari, M. K., Moya Rueda, F., and Lüdtke, S. (2027). Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition. ACM SAC 2027.
+# DOI: https://doi.org/10.1145/3863959.3873432
+# Attribution and license notices: NOTICE.md
+
 """
 Launch multiple experiments while ensuring you never have more than MAX_PARALLEL
 python processes running under your user at the same time.

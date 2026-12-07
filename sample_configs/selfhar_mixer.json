@@ -1,4 +1,6 @@
 {
+    "NOTICE": ["Paper: Al Kfari, M. K., Moya Rueda, F., and L\u00fcdtke, S. (2027). Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition. ACM SAC 2027. https://doi.org/10.1145/3863959.3873432"],
+
   "tag": "selfhar_mixer",
   "experiment_configs": [
     {

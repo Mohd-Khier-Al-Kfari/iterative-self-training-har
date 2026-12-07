@@ -1,5 +1,6 @@
 {
-    "NOTICE": ["Copyright (C) 2021 C. I. Tang",
+    "NOTICE": ["Paper: Al Kfari, M. K., Moya Rueda, F., and L\u00fcdtke, S. (2027). Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition. ACM SAC 2027. https://doi.org/10.1145/3863959.3873432",
+        "Copyright (C) 2021 C. I. Tang",
         "This program is free software: you can redistribute it and/or modify",
         "it under the terms of the GNU General Public License as published by",
         "the Free Software Foundation, either version 3 of the License, or",

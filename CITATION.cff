@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition"
+type: software
+authors:
+  - family-names: "Al Kfari"
+    given-names: "Moh'd Khier"
+repository-code: "https://github.com/Mohd-Khier-Al-Kfari/iterative-self-training-har"
+preferred-citation:
+  type: conference-paper
+  title: "Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition"
+  authors:
+    - family-names: "Al Kfari"
+      given-names: "Moh'd Khier"
+    - family-names: "Moya Rueda"
+      given-names: "Fernando"
+    - family-names: "Lüdtke"
+      given-names: "Stefan"
+  year: 2027
+  conference:
+    name: "42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)"
+  doi: "10.1145/3863959.3873432"

@@ -1,3 +1,7 @@
+# Paper: Al Kfari, M. K., Moya Rueda, F., and Lüdtke, S. (2027). Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition. ACM SAC 2027.
+# DOI: https://doi.org/10.1145/3863959.3873432
+# Attribution and license notices: NOTICE.md
+
 # optuna_mixer_har_integration.py
 # End-to-end: read datasets with your pipeline + run Optuna to tune a PyTorch MLP-Mixer (with L1 & L2).
 # Assumes your project exposes:
