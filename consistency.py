@@ -1,5 +1,3 @@
-# Paper: Al Kfari, M. K., Moya Rueda, F., and Lüdtke, S. (2027). Iterative Self-Training for Unsupervised Domain Adaptation in Human Activity Recognition. ACM SAC 2027.
-# DOI: https://doi.org/10.1145/3863959.3873432
 # Attribution and license notices: NOTICE.md
 
 import os
@@ -13,14 +11,36 @@ from torchtnt.framework.unit import TPredictUnit
 import torch
 
 __author__ = "Moh'd Khier Al Kfari"
-__copyright__ = "Copyright (C) 2024 Moh'd Khier Al Kfari"
+__copyright__ = "Copyright (C) 2024-2026 Moh'd Khier Al Kfari"
 
 """
-Prior work: Al Kfari and Lüdtke (2024), Domain Adaptation in Human Activity Recognition through Self-Training. https://doi.org/10.1145/3675094.3678465
+Complementing the work of Al Kfari, Moh'd Khier, Moya Rueda, Fernando,
+and Lüdtke, Stefan:
+
+Iterative Self-Training for Unsupervised Domain Adaptation in
+Human Activity Recognition.
+
+Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing
+(SAC 2027).
+
+Access to Article:
+    https://doi.org/10.1145/3863959.3873432
+
+This implementation extends our previous work:
+    Al Kfari, M. K., and Lüdtke, S. (2024).
+    Domain Adaptation in Human Activity Recognition through Self-Training.
+    https://doi.org/10.1145/3675094.3678465
+
+This implementation is built upon and inspired by the work of Tang et al.:
+    SelfHAR: Improving Human Activity Recognition through Self-Training
+    with Unlabeled Data (2021).
+    https://doi.org/10.1145/3448112
 
 Contact: mohd.kfari@uni-rostock.de
 
-Copyright (C) 2024 M. K. Al Kfari
+Copyright (C) 2024-2026 Moh'd Khier Al Kfari
+
+SPDX-License-Identifier: GPL-3.0-or-later
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -29,7 +49,7 @@ the Free Software Foundation, either version 3 of the License, or
 
 This program is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License

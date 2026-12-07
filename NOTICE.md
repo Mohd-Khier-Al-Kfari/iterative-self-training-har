@@ -6,7 +6,7 @@ Al Kfari, M. K., Moya Rueda, F., and Lüdtke, S. (2027). Iterative Self-Training
 
 ## Code and configuration provenance
 
-- Established notices in the Python sources identify Moh'd Khier Al Kfari (2024). These copyright years are retained. The source headers that permit GPL version 3 or later are marked accordingly. The repository includes the [GPL version 3 license text](LICENSE).
+- The original project Python sources identify Moh'd Khier Al Kfari (2024–2026). The source headers that permit GPL version 3 or later are marked accordingly. The repository includes the [GPL version 3 license text](LICENSE).
 - Existing configuration notices credit C. I. Tang (2021). The project builds on [SelfHAR](https://github.com/iantangc/SelfHAR) ([paper](https://doi.org/10.1145/3448112)) and [Domain Adaptation in Human Activity Recognition through Self-Training](https://doi.org/10.1145/3675094.3678465).
 - The manuscript identifies AdaTime as an architectural reference. The final per-file provenance of borrowed components still needs confirmation against the original sources.
 
