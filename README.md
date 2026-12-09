@@ -4,7 +4,7 @@
 
 This PyTorch project studies closed-set cross-dataset adaptation for wearable human activity recognition. A teacher trained on labeled source data assigns pseudo-labels to the unlabeled target windows. In each round, the method ranks target windows within each predicted activity, combines the selected windows with the source data, and trains a new student. The student becomes the teacher for the next round.
 
-![Workflow from source teacher training through target pseudo-label selection and student training](docs/images/iterative-self-training.png)
+![Workflow from source teacher training through target pseudo-label selection and student training](docs/images/iterative-self-training.svg)
 
 ## Experimental setup
 
